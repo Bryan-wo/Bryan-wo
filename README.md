@@ -114,19 +114,9 @@ Python | Django | MySQL | HTML5 | CSS3 | JavaScript
 - 📌 Organização e responsabilidade.
 - 🚀 Proatividade e interesse em novos conhecimentos.
 
- 📊 GitHub
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Bryan-wo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-</p>
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bryan-wo&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-📫 Vamos nos conectar?
+**📫 Vamos nos conectar?**
 
 <p>
   <a href="https://www.linkedin.com/in/kevyn-bryan-704966350/">
